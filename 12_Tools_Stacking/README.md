@@ -17,4 +17,4 @@ Used multiple AI tools in a sequential workflow to research the topic "Artificia
 
 ## Output
 
-See the final AI-generated document and individual tool workflow screenshots in this folder.
+See the final AI-generated document and individual tool workflow files in this folder.
