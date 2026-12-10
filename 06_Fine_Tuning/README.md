@@ -1,8 +1,8 @@
-# **FINE-TUNING – PRE-TRAINED NLP MODEL WORKING PROTOTYPE**
+# **FINE-TUNING**
 
 ## **Objective**
 
-To demonstrate how pre-trained NLP models available on Hugging Face can be explored, accessed, and executed for natural language processing tasks.
+To demonstrate how pre-trained models that can be explored, accessed, and executed for natural language processing tasks.
 
 ## **Tool Used**
 
