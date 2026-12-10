@@ -14,4 +14,4 @@ Integrated Ollama with MLflow to generate AI responses, track model parameters, 
 
 ## Output
 
-See the tracked experiments, generated AI responses, performance metrics, traces, and corresponding screenshots in this folder.
+See the tracked experiments, generated AI responses, performance metrics, traces, and corresponding screenshots and files in this folder.
