@@ -1,41 +1,17 @@
 # PROMPT ENGINEERING
 
-## 1. Objective
+## Objective
 
-To demonstrate how effective prompt engineering techniques can improve AI-generated responses by providing clear instructions, relevant context, and structured prompts.
+To design and improve effective prompts using AI prompt engineering techniques to generate professional customer support email replies.
 
-## 2. Tools Used
+## Tool Used
 
-- ChatGPT – AI-powered response generation
-- Prompt Engineering(Cow boy) – Designing and refining effective prompts 
+Prompt Cowboy AI
 
-## 3. Implementation
+## Implementation
 
-1. Selected a customer-support use case for testing prompt engineering.
-2. Created a prompt covering order delays, refund requests, and login issues.
-3. Provided clear instructions, context, and expected output requirements.
-4. Submitted the prompt to ChatGPT.
-5. Generated AI responses based on the given instructions.
-6. Reviewed the output for relevance, clarity, accuracy, and completeness.
+Created a customer support email reply agent using Prompt Cowboy AI. Initially provided a basic prompt to handle order delays, refund requests, and login issues. Used the Suggest Improvements feature to enhance the prompt with clear instructions, appropriate responses, empathetic tone, and actionable next steps. The improved prompt generates complete, professional email replies with subject lines, greetings, body content, and sign-offs.
 
-## 4. Workflow
+## Output
 
-Use Case Selection → Prompt Design → Prompt Submission → AI Response Generation → Output Evaluation
-
-## 5. Output
-
-Successfully designed and tested structured prompts to generate clear, relevant, and context-aware customer-support responses using ChatGPT.
-
-## 6. Implementation Platform
-
-ChatGPT – Prompt creation and AI response generation.
-
-## 7. Project Files
-
-- README.md – Prototype documentation.
-- prompt.txt – Designed customer-support prompt.
-- screenshots/ – Prompt input and generated response evidence.
-
-## 8. Platform
-
-ChatGPT: https://chatgpt.com/
+See the generated prompt, improved prompt, and corresponding screenshots and files in this folder.
