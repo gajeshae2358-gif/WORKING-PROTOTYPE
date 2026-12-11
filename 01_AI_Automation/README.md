@@ -1,4 +1,4 @@
-# DAILY AI NEWS REPORT AUTOMATION
+# AI AUTOMATION
 
 ## 1. Objective
 To automate the collection of AI and technology news, generate concise summaries using AI, and deliver daily news reports through Gmail.
